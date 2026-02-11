@@ -1,5 +1,5 @@
 [project]
-name = "permit-fastmcp"
+name = "iflow-mcp_permitio-permit-fastmcp"
 version = "0.1.0"
 description = "Permit.io authorization middleware for FastMCP servers."
 readme = "README.md"
@@ -21,6 +21,9 @@ classifiers = [
     "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
 ]
+
+[project.scripts]
+permit-fastmcp = "permit_fastmcp.cli:main"
 
 [project.optional-dependencies]
 dev = [
